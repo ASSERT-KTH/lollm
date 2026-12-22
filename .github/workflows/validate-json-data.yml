@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744
 
       - name: Validate JSON files
-        uses: cardinalby/schema-validator-action@v3
+        uses: cardinalby/schema-validator-action@95ce895b6846cc7d931785fcaa46c84816753612 # v3
         with:
           file: 'data/**/assessment.json' 
           schema: 'schemas/assessment.schema.json'
