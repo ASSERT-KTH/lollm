@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: lollm
+repository-code: https://github.com/ASSERT-KTH/lollm
+authors:
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Etemadi
+  given-names: Khashayar
+- family-names: Fang
+  given-names: Sen
+- family-names: Gamage
+  given-names: Yogya
+- family-names: Liu
+  given-names: Yi
+- family-names: Liu
+  given-names: Yuxin
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Ron
+  given-names: Javier
+- family-names: Silva
+  given-names: André
+- family-names: Tiwari
+  given-names: Deepika
+preferred-citation:
+  type: article
+  title: Generative AI to Generate Test Data Generators
+  authors:
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Etemadi
+    given-names: Khashayar
+  - family-names: Fang
+    given-names: Sen
+  - family-names: Gamage
+    given-names: Yogya
+  - family-names: Liu
+    given-names: Yi
+  - family-names: Liu
+    given-names: Yuxin
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Ron
+    given-names: Javier
+  - family-names: Silva
+    given-names: André
+  - family-names: Tiwari
+    given-names: Deepika
+  year: 2024
+  journal: IEEE Software
+  doi: 10.1109/MS.2024.3418570
+  url: https://arxiv.org/abs/2401.17626
+  identifiers:
+  - type: other
+    value: arXiv:2401.17626
